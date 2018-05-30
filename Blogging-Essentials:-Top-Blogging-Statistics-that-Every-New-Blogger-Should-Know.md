@@ -1,0 +1,24 @@
+Welcome to the tracking-your-traffic wiki!
+<p style="text-align: justify;">Blogging is fun, but it should be done with responsibilities; this means, you have to take care of everything, including taking care of its statistics.&nbsp;</p>
+<p style="text-align: center;"><a href="/lillianjenkins/go/gallery/item/159419515"><img src="http://images.onesite.com/medicalmingle.com/user/lillianjenkins/213b38bf6e6eea0aada0acbb1a3dc66b.png?v=191400" width="400" /></a></p>
+<p style="text-align: justify;"><b>Why do you need to know statistics?</b></p>
+<p style="text-align: justify;">Understanding the stats of your blog&rsquo;s performance enables you to:</p>
+<p style="text-align: justify;">&bull; &nbsp; &nbsp;Know your strength and weaknesses.<br /> &bull; &nbsp; &nbsp;Make new adjustments or recreate your strategies if you find your stats are not going too well.<br /> &bull; &nbsp; &nbsp;Keep you in focus with your goal.</p>
+<p style="text-align: justify;">To make money blogging successful, you have to be keen in understanding every blog stat and its essentials, because if you do, according to the experts, it can:</p>
+<p style="text-align: justify;">&bull; &nbsp; &nbsp;Help you increase web visits<br /> &bull; &nbsp; &nbsp;Help you get more repeat visits<br /> &bull; &nbsp; &nbsp;Help you increase your site traffic&nbsp;<br /> &bull; &nbsp; &nbsp;Help you get social media followers&nbsp;<br /> &bull; &nbsp; &nbsp;Help you generate generous leads per week</p>
+<p style="text-align: justify;">So, as a new blog&nbsp;<a href="http://www.cws.illinois.edu/workshop/writers/tips/writersblock/" target="_blank" title="writer">writer</a>, here are a few blogging statistics that you should know:</p>
+<p style="text-align: justify;"><b>1. &nbsp; &nbsp;The traffic sources</b><br /> In web analytics, the traffic source is a system that provides you an overview of various kinds of traffic sources that are usually sent to your website. When&nbsp;<a href="http://howtostartablog.com/how-to-get-more-visitors-to-your-blog/" target="_blank" title="tracking your traffic">tracking your traffic</a>, you have to understand the following sources:</p>
+<p style="text-align: justify;"><b>&bull; &nbsp; &nbsp;The direct traffic &ndash;</b> This type of traffic accumulates when a web user directly types a particular URL in the search engine.&nbsp;</p>
+<p style="text-align: justify;"><b>&bull; &nbsp; &nbsp;The referring URLs &ndash;</b> This type of traffic accumulates when other sites send traffic to your site; this includes, banner ads, campaign ads, and other sites that are affiliated with yours.</p>
+<p style="text-align: justify;"><b>&bull; &nbsp; &nbsp;The search engines &ndash;</b> This includes Google, Yahoo, Bing and more, creates organic and paid traffic.</p>
+<p style="text-align: justify;"><b>2. &nbsp; &nbsp;The bounce rate</b></p>
+<p style="text-align: justify;">The bounce rate explains the percentage of web visitors on your blog and leaves without going deep into the blog or reading the whole content that you have published.&nbsp;</p>
+<p style="text-align: justify;"><b>Is having a high bounce rate bad?</b></p>
+<p style="text-align: justify;"><b>Yes, it is; because it could mean:</b></p>
+<p style="text-align: justify;">&bull; &nbsp; &nbsp;The quality of your blog page is low<br /> &bull; &nbsp; &nbsp;It does not have anything to make the web visitors stay longer<br /> &bull; &nbsp; &nbsp;Your readers do not get what they were looking for<br /> &bull; &nbsp; &nbsp;The web visitors have found other resources</p>
+<p style="text-align: justify;">If you find your bounce rate high, you have to do something to avoid losing your loyal audience. There are best blog plugins that can help you improve your web designs. Also, there are&nbsp;<a href="http://goinswriter.com/writing-tips/" target="_blank" title="writing tips">writing tips</a>&nbsp;that can help you create more valuable and powerful content.&nbsp;</p>
+<p style="text-align: justify;"><b>3. &nbsp; &nbsp;The site overlay</b></p>
+<p style="text-align: justify;">The site overlay is a stat that accumulates when your site&rsquo;s visitor clicks a particular area on your blog. In other words, it tells you where your web visitor clicks when they are exploring your blogsite. The importance of this stat enables you to understand what holds your visitors to click some of your important content on your blog.</p>
+<p style="text-align: justify;"><b>Final Thoughts</b></p>
+<p style="text-align: justify;">There are more stats that you need to know if you want to succeed in a competitive industry. Also, if you find your stats are going down, you have to do something to keep and sustain your site like writing valuable content. Additionally, if your stat is at an advantage, do not stop from being innovative because the world of internet is dynamic.</p>
+<p style="text-align: justify;"></p>
